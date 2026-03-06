@@ -1,7 +1,7 @@
 Django==5.2.6
 djangorestframework==3.16.1
 python3-saml==1.16.0
-django-allauth==65.4.1
+django-allauth==65.14.1
 psycopg[binary,pool]==3.2.4
 uwsgi==2.0.28
 django-redis==5.4.0
