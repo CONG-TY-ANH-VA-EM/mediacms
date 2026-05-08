@@ -1,4 +1,4 @@
-Django==5.2.6
+Django==5.2.14
 djangorestframework==3.16.1
 python3-saml==1.16.0
 django-allauth==65.4.1
